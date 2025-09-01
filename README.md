@@ -1,16 +1,7 @@
-# service_car
+# Manager_service_car
 
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<img width="1080" height="2400" alt="Image" src="https://github.com/user-attachments/assets/778f3628-ff8a-4395-93db-5a4958142fea" />
+<img width="1080" height="2400" alt="Image" src="https://github.com/user-attachments/assets/8201edcf-56a9-400e-a1a3-ec0251c5a13a" />
+<img width="1080" height="2400" alt="Image" src="https://github.com/user-attachments/assets/abf4f99d-b5bd-4d3c-ab68-015733040e44" />
+<img width="1080" height="2400" alt="Image" src="https://github.com/user-attachments/assets/aad82a50-f74a-48b6-a16f-46e7d4a44c45" />
+<img width="1080" height="2400" alt="Image" src="https://github.com/user-attachments/assets/197dd41d-1f48-441b-9a8b-359ddca7a9eb" />
